@@ -1,0 +1,58 @@
+Software Engineering / PHP & Laravel
+BE07 - Database Fundamentals and MySQL
+Description
+Study the following topics:
+• Introduction to databases.
+• Relational vs. non-relational databases.
+• Introduction to MySQL.
+• Database, table, row, and column concepts.
+• Primary keys.
+• Foreign keys.
+• Unique constraints.
+• Default values.
+• NULL values.
+• Data types:
+o INT
+o VARCHAR
+o TEXT
+o DATE
+o DATETIME
+o DECIMAL
+o BOOLEAN/TINYINT
+• Database relationships:
+o One-to-one
+o One-to-many
+o Many-to-many
+• Database normalization.
+• First, Second, and Third Normal Forms.
+• Database indexes.
+• Referential integrity.
+• Introduction to database design tools.
+
+Instructions
+Understand relational databases and how backend applications store and retrieve data. Learn database design fundamentals and how to create relational database structures.
+
+
+Assignment Details
+Description
+Design a relational database for a small School Management System.
+Assignment Requirements:
+Create the following tables:
+1. students
+2. teachers
+3. courses
+4. classes
+5. enrollments
+6. student_attendance
+Implement the following:
+• Define appropriate columns and data types.
+• Add primary keys.
+• Add foreign keys.
+• Add unique constraints where necessary.
+• Establish one-to-many relationships.
+• Establish many-to-many relationships through the enrollment table.
+• Add suitable indexes.
+• Define appropriate NULL and default constraints.
+• Insert sample records into each table.
+• Create an ER diagram representing the database relationships.
+• Explain why each relationship was selected.
